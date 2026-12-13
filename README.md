@@ -6,6 +6,7 @@
   <a href="https://www.linkedin.com/in/shruti-rajput-693a9a24a/">LinkedIn</a> ·
   <a href="https://github.com/ShrutiRajput">GitHub</a> ·
   <a href="mailto:shrutii.r111@gmail.com">Email</a> ·
+  <a href="https://shrutirajput.github.io">Portfolio</a> ·
   Gurugram, India
 </p>
 
@@ -14,7 +15,6 @@
 Full-stack engineer who enjoys owning features end to end: clean UIs, solid APIs, and the data layer underneath.<br>
 Right now I'm going deep on AI engineering: LLMs, RAG, embeddings, and building AI features people actually use.<br>
 I like to build in public: ship small, get feedback, improve.<br>
-Check out my work at https://shrutirajput.github.io <br>
 Currently building <a href="https://github.com/ShrutiRajput/studymate-ai"><b>StudyMate</b></a>, an AI study companion that lets you chat with your notes.
 
 ### Stack
