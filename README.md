@@ -7,7 +7,6 @@
   <a href="https://github.com/ShrutiRajput">GitHub</a> ·
   <a href="mailto:shrutii.r111@gmail.com">Email</a> ·
   <a href="https://shrutirajput.github.io">Portfolio</a> ·
-  Gurugram, India
 </p>
 
 ### About
