@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/shruti-rajput-693a9a24a/">LinkedIn</a> ·
   <a href="https://github.com/ShrutiRajput">GitHub</a> ·
   <a href="mailto:shrutii.r111@gmail.com">Email</a> ·
-  <a href="https://shrutirajput.github.io">Portfolio</a> ·
+  <a href="https://shrutirajput.github.io">Portfolio</a>
 </p>
 
 ### About
